@@ -4,7 +4,6 @@ from picture import Picture
 
 
 class SeamCarver(Picture):
-    ## TO-DO: fill in the methods below
     def energy(self, i: int, j: int) -> float:
         '''
         Return the energy of pixel at column i and row j
