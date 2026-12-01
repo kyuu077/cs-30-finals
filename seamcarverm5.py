@@ -47,8 +47,6 @@ class SeamCarver(Picture):
         energy = math.sqrt(horizontalDiff + VerticalDiff)
         return energy
 
-        raise NotImplementedError
-
     def find_vertical_seam(self) -> list[int]:
         '''
         Return a sequence of indices representing the lowest-energy
@@ -93,8 +91,6 @@ class SeamCarver(Picture):
             seam[j - 1] = lowest
 
         return seam
-
-        raise NotImplementedError
 
     def _transposed(self) -> 'SeamCarver':
         '''
@@ -150,7 +146,7 @@ class SeamCarver(Picture):
         Milestone 5 (pytest -m m5)
         '''
         H, W = self.height(), self.width()
-        
+
         t = self._transposed()
         t.remove_vertical_seam(seam)
 
@@ -161,7 +157,6 @@ class SeamCarver(Picture):
             del self[i, H - 1]
 
         self._height = H - 1
-
 
 class SeamError(Exception):
     pass
